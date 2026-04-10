@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciação de Pagamentos — 12/04/26</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .slide {
+    width: 1280px;
+    min-height: 720px;
+    background: #ffffff;
+    position: relative;
+    padding: 28px 32px 20px 32px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  }
+
+  /* TOP BAR */
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+  .info-box {
+    border: 1.5px solid #b0c8b0;
+    background: #f2f9f2;
+    padding: 7px 16px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .info-box a { color: #1a7a3a; text-decoration: underline; }
+  .updated { font-size: 12px; color: #888; text-align: right; }
+  .top-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+
+  /* TITLE */
+  .title-block { margin-bottom: 16px; }
+  .title-block .label { color: #2e7d32; font-size: 15px; font-weight: 500; }
+  .title-block h1 { color: #2e7d32; font-size: 46px; font-weight: 800; line-height: 1; }
+
+  /* GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    flex: 1;
+  }
+  .card {
+    border: 1.5px solid #ddd;
+    border-radius: 4px;
+    padding: 18px 20px;
+    min-height: 360px;
+  }
+  .card-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-title .icon { font-size: 18px; }
+
+  /* UPDATES */
+  .update-item { margin-bottom: 16px; }
+  .update-item .name { font-size: 14px; font-weight: 600; }
+  .update-item .since { font-size: 11px; color: #888; margin-bottom: 4px; }
+  .update-item .numbers { font-size: 13px; color: #333; line-height: 1.7; }
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .badge-green { background: #d4edda; color: #155724; }
+  .badge-blue { background: #cce5ff; color: #004085; }
+  .badge-orange { background: #fff3cd; color: #856404; }
+  .badge-gray { background: #e2e3e5; color: #383d41; }
+
+  /* PRIORIDADES */
+  .priority-item { margin-bottom: 10px; font-size: 13px; }
+  .priority-item .pname { font-weight: 600; }
+  .priority-item ul { padding-left: 16px; margin-top: 3px; }
+  .priority-item ul li { font-size: 12px; color: #444; margin-bottom: 2px; }
+  .priority-item ul ul { list-style: circle; }
+
+  /* RISCOS */
+  .risk-section { margin-bottom: 14px; }
+  .risk-section .rtitle { font-size: 13px; font-weight: 700; margin-bottom: 5px; }
+  .risk-section ul { padding-left: 16px; }
+  .risk-section ul li { font-size: 12.5px; color: #444; margin-bottom: 3px; }
+
+  /* FOOTER */
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 11px;
+    color: #888;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+  }
+  .confidential {
+    background: #e53935;
+    color: white;
+    padding: 3px 14px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+
+  <!-- TOP -->
+  <div class="top-bar">
+    <div class="info-box">
+      <strong>PM:</strong> Andressa Myrtys<br>
+      <strong>Saiba+:</strong> <a href="#">Confluence</a>, <a href="#">Roadmap</a>, <a href="#">Board</a> &amp; <a href="#">Informes</a>
+    </div>
+    <div class="top-right">
+      <span class="updated">Atualizado em 13/04/26</span>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <div class="title-block">
+    <div class="label">Open Finance</div>
+    <h1>Iniciação de pagamentos</h1>
+  </div>
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <!-- UPDATES -->
+    <div class="card">
+      <div class="card-title"><span class="icon">ℹ️</span> Updates importantes</div>
+
+      <div class="update-item">
+        <div class="name">TI - Trazer Saldo <span class="since">desde 06/11/25</span></div>
+        <div class="numbers">
+          335k Vínculos ativos<br>
+          943k Pagamentos<br>
+          R$ 213MM transacionados
+        </div>
+      </div>
+
+      <div class="update-item" style="margin-top:18px;">
+        <div class="name">Deeplink para campanhas</div>
+        <span class="badge badge-green">Concluído</span>
+      </div>
+
+      <div class="update-item" style="margin-top:18px;">
+        <div class="name">Campanha ITP 📣</div>
+        <div class="numbers" style="font-size:12px; color:#555; margin-top:4px;">
+          Disparo previsto: <strong>17/04</strong><br>
+          Canais: Email, DM, Inapp, Banner Pix
+        </div>
+      </div>
+    </div>
+
+    <!-- PRIORIDADES -->
+    <div class="card">
+      <div class="card-title"><span class="icon">🔴</span> Prioridades <span style="font-size:11px;font-weight:400;color:#888;">(da semana)</span></div>
+
+      <div class="priority-item">
+        <span class="pname">Hub adicionar dinheiro</span> — <span class="badge badge-blue">Em discovery</span>
+        <ul>
+          <li>V360
+            <ul><li>Teste encerrou 23/03 e voltamos à experiência antiga</li></ul>
+          </li>
+        </ul>
+      </div>
+
+      <div class="priority-item">
+        <span class="pname">TI em empréstimos</span> — <span class="badge badge-orange">Rollout</span>
+        <ul><li>5% da base desde 03/04</li></ul>
+      </div>
+
+      <div class="priority-item">
+        <span class="pname">Jornada unificada de TI</span> — <span class="badge badge-orange">Rollout</span>
+      </div>
+
+      <div class="priority-item">
+        <span class="pname">Dash do Tanker</span> — <span class="badge badge-gray">Em andamento</span>
+      </div>
+
+      <div class="priority-item">
+        <span class="pname">Migração novo hub cashin</span> — <span class="badge badge-gray">Em andamento</span>
+      </div>
+
+      <div class="priority-item">
+        <span class="pname">Análise conversão novo hub</span> — <span class="badge badge-gray">Em andamento</span>
+      </div>
+
+      <div class="priority-item">
+        <span class="pname">TI em empréstimos feedback de contratação</span> — <span class="badge badge-gray">Em andamento</span>
+      </div>
+    </div>
+
+    <!-- RISCOS -->
+    <div class="card">
+      <div class="card-title"><span class="icon">⚠️</span> Riscos e impactos</div>
+
+      <div class="risk-section">
+        <div class="rtitle">Tickets Recebidos de CX</div>
+        <ul><li>1 - Consumidor Gov</li></ul>
+      </div>
+
+      <div class="risk-section">
+        <div class="rtitle">Ticket SD</div>
+        <ul><li>NA</li></ul>
+      </div>
+
+      <div class="risk-section">
+        <div class="rtitle">Tickets abertos para outras IFs:</div>
+        <ul>
+          <li>Nubank - Status Pagamentos</li>
+          <li>Itaú - Status Pagamentos</li>
+        </ul>
+      </div>
+
+      <div class="risk-section">
+        <div class="rtitle">Férias e ausências</div>
+        <ul><li>NA</li></ul>
+      </div>
+    </div>
+
+  </div><!-- /grid -->
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span>Todos os direitos reservados ® 2025</span>
+    <span>PicPay</span>
+    <span>Esse material é classificado como <span class="confidential">Confidencial</span></span>
+  </div>
+
+</div>
+</body>
+</html>
