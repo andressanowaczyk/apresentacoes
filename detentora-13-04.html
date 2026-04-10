@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detentora de Conta — 12/04/26</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .slide {
+    width: 1280px;
+    min-height: 720px;
+    background: #ffffff;
+    position: relative;
+    padding: 28px 32px 20px 32px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  }
+
+  /* TOP BAR */
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+  .info-box {
+    border: 1.5px solid #b0c8b0;
+    background: #f2f9f2;
+    padding: 7px 16px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .info-box a { color: #1a7a3a; text-decoration: underline; }
+  .updated { font-size: 12px; color: #888; text-align: right; }
+  .top-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+
+  /* TITLE */
+  .title-block { margin-bottom: 16px; }
+  .title-block .label { color: #2e7d32; font-size: 15px; font-weight: 500; }
+  .title-block h1 { color: #2e7d32; font-size: 46px; font-weight: 800; line-height: 1; }
+
+  /* GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+  }
+  .card {
+    border: 1.5px solid #ddd;
+    border-radius: 4px;
+    padding: 18px 20px;
+    min-height: 360px;
+  }
+  .card-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .badge-green { background: #d4edda; color: #155724; }
+  .badge-blue { background: #cce5ff; color: #004085; }
+  .badge-orange { background: #fff3cd; color: #856404; }
+  .badge-gray { background: #e2e3e5; color: #383d41; }
+  .badge-red { background: #f8d7da; color: #721c24; }
+
+  /* UPDATES */
+  .update-item { margin-bottom: 14px; font-size: 13.5px; }
+  .update-big { font-size: 22px; font-weight: 700; color: #2e7d32; margin-bottom: 4px; }
+
+  /* PRIORIDADES */
+  .priority-section { margin-bottom: 14px; }
+  .priority-section .psection-title { font-size: 13px; font-weight: 700; margin-bottom: 6px; color: #111; }
+  .priority-item { margin-bottom: 8px; font-size: 13px; }
+  .priority-item .pname { font-weight: 600; }
+  .priority-item ul { padding-left: 16px; margin-top: 3px; }
+  .priority-item ul li { font-size: 12px; color: #444; margin-bottom: 2px; }
+  .priority-item ul ul { list-style: circle; }
+
+  /* RISCOS */
+  .risk-section { margin-bottom: 14px; }
+  .risk-section .rtitle { font-size: 13px; font-weight: 700; margin-bottom: 5px; }
+  .risk-section ul { padding-left: 16px; }
+  .risk-section ul li { font-size: 12.5px; color: #444; margin-bottom: 3px; }
+  .risk-alert {
+    background: #fff8e1;
+    border-left: 3px solid #f9a825;
+    padding: 7px 10px;
+    font-size: 12px;
+    color: #555;
+    margin-top: 4px;
+  }
+
+  /* FOOTER */
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 11px;
+    color: #888;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+  }
+  .confidential {
+    background: #e53935;
+    color: white;
+    padding: 3px 14px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+
+  <!-- TOP -->
+  <div class="top-bar">
+    <div class="info-box">
+      <strong>PM:</strong> Andressa Myrtys, Caio Pereira<br>
+      <strong>Saiba+:</strong> <a href="#">Confluence</a>, <a href="#">Roadmap</a>, <a href="#">Board</a> &amp; <a href="#">Informes</a>
+    </div>
+    <div class="top-right">
+      <span class="updated">Atualizado em 13/04/26</span>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <div class="title-block">
+    <div class="label">Open Finance</div>
+    <h1>Detentora de Conta</h1>
+  </div>
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <!-- UPDATES -->
+    <div class="card">
+      <div class="card-title"><span>ℹ️</span> Updates importantes</div>
+      <div class="update-item">
+        <div class="update-big">7 tickets finalizados</div>
+        <div style="font-size:12px; color:#888;">sprint atual</div>
+      </div>
+    </div>
+
+    <!-- PRIORIDADES -->
+    <div class="card">
+      <div class="card-title"><span>🔴</span> Prioridades <span style="font-size:11px;font-weight:400;color:#888;">(da semana)</span></div>
+
+      <div class="priority-section">
+        <div class="psection-title">JSR V2.2 PF e PJ — <span style="color:#e53935;">19/04 ⚠️</span></div>
+        <div class="priority-item">
+          <span class="pname">Execução do Piloto</span> — <span class="badge badge-gray">Em andamento</span>
+        </div>
+        <div class="priority-item">
+          <span class="pname">Tickets 25</span>
+          <ul>
+            <li><span class="badge badge-gray" style="font-size:11px;">18 Em andamento</span>
+              <ul>
+                <li>12 FVP Piloto JSR</li>
+                <li>Ticket 128317 FVP</li>
+              </ul>
+            </li>
+            <li><span class="badge badge-orange" style="font-size:11px;">7 Aguardando</span></li>
+          </ul>
+        </div>
+        <div class="priority-item">
+          <span class="pname">Correções fluxos ofensores (Desempenho/Disponibilidade)</span> — <span class="badge badge-gray">Em andamento</span>
+        </div>
+        <div class="priority-item">
+          <span class="pname">Consulta de saldo no pagamento imediato</span> — <span class="badge badge-gray">Em andamento</span>
+        </div>
+      </div>
+
+      <div class="priority-section">
+        <div class="psection-title">22/04 — API Pagamentos V5 <span style="color:#e53935;">⚠️ Prazo regulatório</span></div>
+        <div class="priority-item">
+          <span class="pname">V5 Pagamentos</span> — <span class="badge badge-gray">Em andamento</span>
+        </div>
+        <div class="priority-item">
+          <span class="pname">Jornada Otimizada</span> — <span class="badge badge-gray">Em andamento</span>
+        </div>
+        <div class="priority-item">
+          <span class="pname">PCM Release 2026A</span> — <span class="badge badge-gray">Em andamento</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RISCOS -->
+    <div class="card">
+      <div class="card-title"><span>⚠️</span> Riscos e impactos</div>
+
+      <div class="risk-section">
+        <div class="rtitle">Hub OF</div>
+        <ul><li>Não lista os pagamentos (histórico)</li></ul>
+      </div>
+
+      <div class="risk-section">
+        <div class="rtitle">Entregas regulatórias</div>
+        <div class="risk-alert">
+          ⚠️ <strong>22/04</strong> — 100% certificação API Pagamentos v5.0.0<br>
+          JSR + APDN obrigatórios (PicPay NÃO dispensado)
+        </div>
+      </div>
+
+      <div class="risk-section" style="margin-top:14px;">
+        <div class="rtitle">Férias e ausências</div>
+        <ul><li>NA</li></ul>
+      </div>
+    </div>
+
+  </div><!-- /grid -->
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span>Todos os direitos reservados ® 2025</span>
+    <span>PicPay</span>
+    <span>Esse material é classificado como <span class="confidential">Confidencial</span></span>
+  </div>
+
+</div>
+</body>
+</html>
